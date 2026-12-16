@@ -2,9 +2,6 @@
 
 A complete, beginner-friendly supervised machine learning project that predicts whether a breast tumor is **malignant** or **benign** from measurements taken from a biopsy image.
 
-> **Internship project** — completed as part of the **Virtual Internship at [Thiranex](https://www.thiranex.in/)**.  
-> **Task 2 of 4 — Predictive Modeling Using Machine Learning:** Build supervised models (Logistic Regression, Decision Tree, Random Forest), train and test them, and evaluate performance with confusion matrices and ROC curves.
-
 ## Table of Contents
 
 1. [Project Overview](#project-overview)

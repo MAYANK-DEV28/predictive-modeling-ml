@@ -182,3 +182,7 @@ predictive-modeling-ml/
 ├── requirements.txt
 └── .gitignore
 ```
+
+## License
+
+Code: [MIT License](LICENSE). The dataset keeps its own terms, see the Dataset section.
